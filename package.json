@@ -1,0 +1,19 @@
+{
+  "name": "gsm-module",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js",
+    "start:chacha": "node server_chacha.js",
+    "send:usb": "node pc_usb_sender.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1",
+    "serialport": "^13.0.0"
+  }
+}
